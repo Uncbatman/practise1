@@ -1,0 +1,80 @@
+body{
+    font: roboto;
+    margin: 0;
+    
+}
+.header{
+    background-color: rgba(31, 41, 55, 1);
+    color: aliceblue;
+    /* display: flex; */
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+}
+.nav{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+
+}
+a{
+    text-decoration: none;
+}
+.hero{
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+}
+.content{
+    width: 500px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.africa{
+    display: flex;
+    width: 300px;
+    height: 70px;
+}
+button{
+    background: blue;
+    color: white;
+    text-align: center;
+    border-radius: 20px;
+    padding: 5px 6px;
+    margin-top: 0;
+}
+.text{
+    text-align: center;
+}
+.main{
+    display: flex;
+   justify-content: space-around;
+}
+.card{
+    display: flex;
+    width: 200px;
+    height: auto;
+    text-align: center;
+    gap: 20px;
+}
+.quote{
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    margin: 50px;
+    /* max-width: fit-content; */
+    padding: 30px;
+    text-align: center;
+    font-size: 30px;
+}
+.cta{
+    background: blue;
+    width: fit-content;
+    /* cleartext-align: center; */
+    margin: auto;
+    height: fit-content;
+    border-radius: 10px;
+    padding: 20px;
+
+}
